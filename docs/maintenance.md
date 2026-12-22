@@ -21,6 +21,8 @@ project directory. Public source links use verified current repositories,
 including projects still under `mbianchidev`. Some organization-profile links
 describe planned transfers and must not be copied without checking them.
 Update the company directory on `synctune.it` when changing branch entries.
+2DnD has its own website at `https://2dnd.synctune.it`; the playable game is at
+`/game.html`. Blockster 2D is an archived game jam project in `mbianchigaming`.
 
 Keep private projects unlinked and label their availability. Do not invent
 release dates, store listings, testimonials or product screenshots.
